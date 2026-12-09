@@ -1,7 +1,7 @@
 # Script: "Too tired to train?" (built on the reel's format, new words)
 
 Same shape as the reel you broke down: a twist hook → four "Ask the…" examples → a turn back on the viewer → a reframe → a short final line after a pause.
-About 140 words. At your normal pace that's roughly 35–45 s. The original ran at 231 words per minute, which is fast, so don't slow down to sound "serious".
+About 130 words: roughly 33 s at the original's pace, 40 s at a calmer one. The original ran at 231 words per minute, which is fast, so don't slow down to sound "serious".
 
 ---
 
