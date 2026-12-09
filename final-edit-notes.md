@@ -8,7 +8,7 @@
 | Zooms / b-roll / graphics | None | None |
 | Music | **None**: the pauses are mono room noise, no stereo bed | None, voice only |
 | Loudness | −14.1 LUFS | −14 LUFS target (yours was −26) |
-| Captions | 1–3 words at a time, bold Helvetica-style sans, white, lowercase, no box, about 75% down the frame (on the chest), about 55 px tall at 1080 wide | **v2:** 133 captions, **one word at a time**, Inter Display Bold at 140 px (4K), 25% bigger than v1, white, lowercase, soft shadow, about 76% down, on your chest. Each word stays up for at least 4 frames (0.13 s), so the captions trail your voice by at most 0.23 s |
+| Captions | 1–3 words at a time, bold Helvetica-style sans, white, lowercase, no box, about 75% down the frame (on the chest), about 55 px tall at 1080 wide | **v3:** 133 captions, **one word at a time**, Inter Display Bold at 118 (4K). That's **the same size as the inspiration reel**: "nothing is embarrassing" measures 49.7% of frame width vs the reel's 49.1%, and text height is 4.26% vs 4.35%. Also white, lowercase, soft shadow, about 76% down, on your chest. Each word stays up for at least 4 frames (0.13 s), so the captions trail your voice by at most 0.23 s |
 | Frame | Close, chest-up, at night, eye contact | Same |
 
 Why it feels intense: no cuts, so the pauses and breaths stay in and it feels live. Captions flash 1–3 words at a time, so the eye never rests. And there's no music softening it.
@@ -26,5 +26,5 @@ Why it feels intense: no cuts, so the pauses and breaths stay in and it feels li
   Listen to those two moments. If you said something different, tell me and I'll re-caption.
 
 ## Files
-- Final video: `car_talk_1_final_4k_v2.mp4` (v1 with 1–3 word captions: `car_talk_1_final_4k.mp4`)
+- Final video: `car_talk_1_final_4k_v3.mp4` (v2: one word, size 140; v1: 1–3 words, size 112)
 - Captions: `car_talk_1_captions.ass` (editable: one line per caption with its timing)
