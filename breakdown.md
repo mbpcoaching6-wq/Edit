@@ -34,7 +34,7 @@ The voice starts at 0.00 s and stops at 33.00 s. The longest pause is 0.24 s.
 | 28.2–30.2 | **Payoff** | "And now you've made yourself a high protein dessert." | Hero shots, **558 CALS / 50g P \| 82g C \| 1g F** |
 | 30.3–33.1 | **CTA** | "Save this for later and comment down any other food ideas you want me to make." | **SAVE THIS ✅**, then **COMMENT OTHER IDEAS ⬇️** |
 
-The last shot (from 32.63 s) is the same wide dish shot the video opens on, so the reel loops back into its own hook.
+The last shot (from 32.63 s) is the same wide dish shot the video opens on: the dish slides out to the left, and the opening slides it back in from the left, so the reel loops back into its own hook.
 
 The opening title says 560 Cals and the payoff says 558 CALS. That's a small mismatch in the original.
 
@@ -67,7 +67,18 @@ Many cuts are jump cuts within the same setup, for example at 8.47, 9.43, 11.73,
 
 ### Zooms
 
-No smooth digital zooms. Two jump cuts punch in closer on the same shot, at 2.37 and 29.13 s.
+**Measured.** I first judged "no smooth zooms" by eye, but that was wrong. A later frame-by-frame scale check found smooth digital push-ins on these shots:
+
+| Shot | Zoom |
+|---|---|
+| Spoon digging in (1.3–2.4 s, reused at 28.0–29.1 s) | Steady push-in, +6.5% over 1.1 s |
+| Scoop lift (2.4–3.8 s, reused at 29.1–30.5 s) | Slow push-in, about +2.6%, then the scoop rises toward the lens |
+| Bag reveal (6.7–8.0 s) | Static while the arm reaches in, then about +6% once the bag lands |
+| Frosting spreads (23.6–25.8 s) | Slow push-ins of about +2–3% each |
+
+All other shots are static. There are also jump cuts that punch in on the same shot, at 2.37 and 29.13 s.
+
+The opening isn't a zoom: the dish **slides into frame from the left** across a low, empty table. The last shot is the reverse, with the dish sliding back out to the left, so the reel loops.
 
 ### Captions
 

@@ -6,35 +6,36 @@ HEAD=F+'pkg_fontsource-poppins/files/poppins-latin-800-normal.woff'
 SUB=F+'pkg_fontsource-poppins/files/poppins-latin-500-normal.woff'
 EMO='/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
 W,H=2160,3840; FPS=30
-SEG=[(0.000,1.267,'1942',0.90,0),
-(1.267,2.367,'1945',1.40,0),
-(2.367,3.767,'1945',3.20,1),
-(3.767,5.934,'1947',10.90,0),
-(5.934,7.234,'1912',2.57,0),
-(7.234,7.734,'1916',2.00,0),
-(7.734,8.267,'1916',4.60,0),
-(8.267,8.700,'1917',2.00,0),
-(8.700,9.300,'1917',3.20,0),
-(9.300,9.767,'1918',4.50,0),
-(9.767,10.400,'1919',9.40,0),
-(10.400,11.000,'1920',5.20,0),
-(11.000,11.600,'1921',1.40,0),
-(11.600,12.200,'1925',2.40,0),
-(12.200,12.533,'1927',0.87,0),
-(12.533,13.300,'1928',4.90,0),
-(13.300,14.267,'1930',0.00,0),
-(14.267,15.067,'1933',0.40,0),
-(15.067,16.067,'1930',2.50,0),
-(16.067,17.267,'1935',1.20,0),
-(17.267,17.900,'1936',2.00,0),
-(17.900,18.700,'1936',7.60,0),
-(18.700,19.367,'1937',2.90,0),
-(19.367,20.067,'1937',6.00,0),
-(20.067,20.834,'1946',0.00,0),
-(20.834,21.934,'1945',12.50,0),
-(21.934,23.334,'1945',15.30,1),
-(23.334,25.434,'1945',7.50,0),
-(25.434,25.934,'1942',2.20,0)]
+SEG=[(0, 0.067, '1942', [(1.5, 1, 0.067)], None),
+(0.067, 1.267, '1942', [(0.0, 3, 0.3), (0.9, 1, 0.9)], None),
+(1.267, 2.367, '1945', [(1.4, 1, 1.1)], (1.0, 1.085, 0)),
+(2.367, 3.767, '1945', [(3.2, 1, 1.4)], (1.15, 1.18, 0)),
+(3.767, 5.934, '1947', [(10.9, 1, 2.167)], None),
+(5.934, 7.234, '1912', [(2.57, 1, 1.3)], (1.0, 1.06, 0.33)),
+(7.234, 7.734, '1916', [(2.0, 1, 0.5)], None),
+(7.734, 8.267, '1916', [(4.6, 1, 0.533)], None),
+(8.267, 8.7, '1917', [(2.0, 1, 0.433)], None),
+(8.7, 9.3, '1917', [(3.2, 1, 0.6)], None),
+(9.3, 9.767, '1918', [(4.5, 1, 0.467)], None),
+(9.767, 10.4, '1919', [(9.4, 1, 0.633)], None),
+(10.4, 11.0, '1920', [(5.2, 1, 0.6)], None),
+(11.0, 11.6, '1921', [(1.4, 1, 0.6)], None),
+(11.6, 12.2, '1925', [(2.4, 1, 0.6)], None),
+(12.2, 12.533, '1927', [(0.87, 1, 0.333)], None),
+(12.533, 13.3, '1928', [(4.9, 1, 0.767)], None),
+(13.3, 14.267, '1930', [(0.0, 1, 0.967)], None),
+(14.267, 15.067, '1933', [(0.4, 1, 0.8)], None),
+(15.067, 16.067, '1930', [(2.5, 1, 1.0)], None),
+(16.067, 17.267, '1935', [(1.2, 1, 1.2)], None),
+(17.267, 17.9, '1936', [(2.0, 1, 0.633)], None),
+(17.9, 18.7, '1936', [(7.6, 1, 0.8)], None),
+(18.7, 19.367, '1937', [(2.9, 1, 0.667)], None),
+(19.367, 20.067, '1937', [(6.0, 1, 0.7)], None),
+(20.067, 20.834, '1946', [(0.0, 1, 0.767)], None),
+(20.834, 21.934, '1945', [(1.4, 1, 1.1)], (1.0, 1.085, 0)),
+(21.934, 23.334, '1945', [(3.2, 1, 1.4)], (1.15, 1.18, 0)),
+(23.334, 25.434, '1945', [(7.5, 1, 2.1)], None),
+(25.434, 25.934, '1946', [(1.0, 1, 0.5)], None)]
 ORANGE=(255,146,28)
 def fit(path,cap):
     f=ImageFont.truetype(path,100); b=f.getbbox('H'); h=b[3]-b[1]
@@ -79,13 +80,36 @@ if step=='labels':
     for n,a,b,l in LAB: label(n,l)
     print('labels ok')
 elif step=='segs':
-    for i,(a,b,c,s,z) in enumerate(SEG):
+    import numpy as np
+    only=[int(x) for x in sys.argv[2:]] or None
+    for i,(a,b,c,pcs,z) in enumerate(SEG):
+        if only and i not in only: continue
         n=round(b*FPS)-round(a*FPS)
-        vf=f'scale={W}:{H}:flags=lanczos'
-        if z: vf=f'scale={round(W*1.15)}:{round(H*1.15)}:flags=lanczos,crop={W}:{H}'
-        vf+=',setsar=1,fps=30,format=yuv420p'
-        subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{s:.3f}','-i',f'{D}/IMG_{c}.MOV','-an','-vf',vf,'-frames:v',str(n),
-            '-c:v','libx264','-preset','veryfast','-crf','12','-r','30',f'{O}/segs/s{i:02d}.mp4'],check=True)
+        outp=f'{O}/segs/s{i:02d}.mp4'
+        if z is None and len(pcs)==1:
+            src=pcs[0][0]
+            subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{src:.3f}','-i',f'{D}/IMG_{c}.MOV','-an','-vf',f'scale={W}:{H}:flags=lanczos,setsar=1,fps=30,format=yuv420p','-frames:v',str(n),
+                '-c:v','libx264','-preset','veryfast','-crf','12','-r','30',outp],check=True); print(i,c,n,flush=True); continue
+        # gather frames as raw via ffmpeg per piece
+        parts=[]
+        for src,sp,od in pcs:
+            k=round(od*FPS) if len(pcs)>1 else n
+            vf=f'setpts=PTS/{sp},fps=30,scale={W}:{H}:flags=lanczos,format=rgb24'
+            raw=subprocess.run(['ffmpeg','-v','error','-ss',f'{src:.3f}','-i',f'{D}/IMG_{c}.MOV','-an','-vf',vf,'-frames:v',str(k),'-f','rawvideo','-'],capture_output=True,check=True).stdout
+            parts.append(np.frombuffer(raw,np.uint8).reshape(-1,H,W,3))
+        fr=np.concatenate(parts)[:n]
+        if len(fr)<n: fr=np.concatenate([fr]+[fr[-1:]]*(n-len(fr)))
+        enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-',
+            '-c:v','libx264','-preset','veryfast','-crf','12','-pix_fmt','yuv420p',outp],stdin=subprocess.PIPE)
+        for j in range(n):
+            f=fr[j]
+            if z:
+                z0,z1,r=z; u=j/max(1,n-1)
+                zz=z0 if u<r else z0+(z1-z0)*(u-r)/(1-r)
+                im=Image.fromarray(f); ia=1/zz
+                f=np.asarray(im.transform((W,H),Image.AFFINE,(ia,0,W/2-ia*W/2,0,ia,H/2-ia*H/2),resample=Image.BICUBIC))
+            enc.stdin.write(f.tobytes())
+        enc.stdin.close(); enc.wait()
         print(i,c,n,flush=True)
 elif step=='final':
     with open(f'{O}/segs/list.txt','w') as fh:
