@@ -25,3 +25,17 @@
 
 ## Rebuild
 `python3 grid.py <tiles_dir with t00.png…t26.png> <out_dir>` writes page1.png–page3.png (2160×3840 transparent overlays). Edit the `pages` list to change habits.
+
+## Trial-reel versions
+Five versions for Instagram trial reels. Each uses a different font and puts a different page first, so the opening frame (the hook) differs between them. Text is sized so every font matches the original's text width (widest label line 480–499 px out of the 550 px between columns).
+
+| Version | Font (headers SemiBold, labels Medium) | Page order (first page = opening frame) |
+|---|---|---|
+| v1 | Poppins | 1 → 2 → 3 (starts on "move your body / meal prep / progress photos") |
+| v2 | Montserrat | 2 → 3 → 1 (starts on "10k steps / try a new workout / take measurements") |
+| v3 | DM Sans | 3 → 1 → 2 (starts on "morning sunlight / sauna or ice bath / reset your routine") |
+| v4 | Outfit | 1 → 3 → 2 |
+| v5 | Nunito | 2 → 1 → 3 |
+
+Fonts are free Google Fonts (Open Font License), taken from the @fontsource npm packages.
+Build: `python3 grid.py <tiles_dir> <out_dir> <header_font> <label_font> <order e.g. 2,3,1>`
