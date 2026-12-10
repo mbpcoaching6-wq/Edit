@@ -20,7 +20,7 @@
 | Page | every day | once a week | once a month |
 |---|---|---|---|
 | 1 (0–4.4 s) | move your body · hit your protein · drink 3L water | meal prep · full rest day · long walk outside | progress photos · test a new PR · review your goals |
-| 2 (4.4–8.2 s) | 8k steps · sleep 7+ hours · stretch 10 minutes | try a new workout · weigh in · cook something new | take measurements · deload week · book a massage |
+| 2 (4.4–8.2 s) | 10k steps · sleep 7+ hours · stretch 10 minutes | try a new workout · weigh in · cook something new | take measurements · fill out calendar · book a massage |
 | 3 (8.2 s–end) | morning sunlight · train with intent · no phone in bed | sauna or ice bath · check in with your coach · plan your training | reset your routine · try a new sport · celebrate a win |
 
 ## Rebuild

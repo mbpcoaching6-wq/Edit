@@ -6,7 +6,7 @@ FH = ImageFont.truetype("/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.o
 FL = ImageFont.truetype("/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf", int(36*K))
 pages = [
  [["move your body","hit your protein","drink 3L water"],["meal prep","full rest day","long walk outside"],["progress photos","test a new PR","review your goals"]],
- [["8k steps","sleep 7+ hours","stretch 10 minutes"],["try a new workout","weigh in","cook something new"],["take measurements","deload week","book a massage"]],
+ [["10k steps","sleep 7+ hours","stretch 10 minutes"],["try a new workout","weigh in","cook something new"],["take measurements","fill out calendar","book a massage"]],
  [["morning sunlight","train with intent","no phone in bed"],["sauna or ice bath","check in with your coach","plan your training"],["reset your routine","try a new sport","celebrate a win"]],
 ]
 headers = ["every day","once a week","once a month"]
