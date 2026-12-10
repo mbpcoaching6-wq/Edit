@@ -1,174 +1,146 @@
-# Reel breakdown: Cinnamon Roll Cream of Rice
+# Reel breakdown: "If you need an energy drink to get through your day…"
 
-Source: https://www.instagram.com/reel/DdSVKnhtT8I/
-Length: 33.1 s · 1080×1920 · 30 fps · stereo audio
+Source: https://www.instagram.com/reel/DgvyDy8v3pm/
+Length: 18.0 s · 1440×2560 · 60 fps · stereo audio
 
 ## Format
 
-**A voiceover over cooking footage.** The whole video is hands-and-food b-roll with the creator talking over it.
+**Someone talking to camera.** It's one continuous selfie take in a parked car. The creator, wearing a backwards cap, talks straight into the lens.
 
-The creator appears on camera once, from 4.5 to 6.7 s, eating from the dish in his kitchen. He doesn't speak to the lens there; the voiceover carries on.
-
-The voice starts at 0.00 s and stops at 33.00 s. The longest pause is 0.24 s.
+There's no b-roll and there are no cuts. The last 1.5 seconds have no talking: he grabs a can and drinks it.
 
 ## Hook
 
-- **Spoken first line (0.00–2.80 s):** "If I were to cheat on my diet, it would definitely be for some cinnamon rolls." It is followed at 2.96 s by "But luckily, I don't have to."
-- **On-screen text (0–6.7 s):** **CINNAMON ROLL** (orange) / **CREAM OF RICE** (white), with "560 Cals | 50g Protein" underneath.
-- **Picture under the hook:** the finished dish, then a spoon digging out a big scoop. The payoff is shown before any of the work.
-- **Hook type:** a confession about a craving, then a twist ("I'd cheat for cinnamon rolls… but I don't have to"). The text adds a name-plus-macros value hook: you know the food and the numbers before the first cut.
-- **Comment reply (5.1–6.7 s):** a screenshot of a viewer's comment ("cinnabun cor…", liked by the author) pops up over the eating shot. So the video is framed as a reply to a request.
+- **Spoken first line (0.00–5.08 s):** "If you need an energy drink to get through your day, I just want you to take a step back and think for a second."
+- **On-screen text:** there's no separate title. The first caption repeats the line: "if you need an energy drink to / get through your day" (0–2.45 s).
+- **Hook type:** a **bait-and-switch**. It opens like a health lecture ("take a step back and think"), which calls out anyone who drinks energy drinks and sets up a telling-off. The rest of the video flips that into a joke.
 
 ## Structure
 
 | Time (s) | Beat | What's said | What's on screen |
 |---|---|---|---|
-| 0.0–4.5 | **Hook** | "If I were to cheat on my diet… But luckily, I don't have to." | Finished dish: 4 quick shots, then a spoon scoop |
-| 4.2–7.2 | **Stakes / promise** | "So here's how to make a cinnamon roll cream of rice that packs 50 grams of protein." | Creator eating (4.5 s), comment sticker (5.1 s) |
-| 7.1–8.0 | Product | "We're going to start off with Elevate cinnamon roll cream of rice…" | Bag of the product, **"Code: JADEN 10% off"** |
-| 8.0–12.3 | **Step 1: base** | "…water, a good amount of salt and cinnamon, give that a mix" | 80 GRAMS → 300 ML Water → SALT & CINNAMON → whisking |
-| 12.3–18.5 | **Step 2: cook** | "Throw it in the microwave for two minutes… repeat in 45 second increments until it looks something like this." | 2:00 MINS → MICROWAVE in 45 sec increments → thickened result |
-| 18.5–22.2 | **Step 3: frosting** | "Greek yogurt, protein powder and more cinnamon to create our frosting." | 175 GRAMS Fat free Greek Yogurt → 1 SCOOP protein powder → CINNAMON → mixing |
-| 22.4–24.8 | **Step 4: layer** | "Add that on top… smoothen that out." | Frosting spooned on and spread (no label) |
-| 24.9–28.2 | **Step 5: topping** | "Top it off with 15 grams of Cinnamon Toast Crunch cereal." | 15 GRAMS Cinnamon Toast Crunch |
-| 28.2–30.2 | **Payoff** | "And now you've made yourself a high protein dessert." | Hero shots, **558 CALS / 50g P \| 82g C \| 1g F** |
-| 30.3–33.1 | **CTA** | "Save this for later and comment down any other food ideas you want me to make." | **SAVE THIS ✅**, then **COMMENT OTHER IDEAS ⬇️** |
+| 0.00–5.08 | **Hook / setup** (fake lecture) | "If you need an energy drink to get through your day, I just want you to take a step back and think for a second." | Serious face, open-hand gestures |
+| 5.08–6.06 | **Pause** | Silence, about 1 s | Caption drops out at 5.55 s |
+| 6.06–8.80 | **Twist** | "Imagine how productive you would be if you had two." | Holds up 2 fingers at "two" (8.0 s) |
+| 8.80–9.72 | **Pause** | About 0.9 s | Caption drops out at 9.35 s |
+| 9.72–16.00 | **Escalation** | "If you had three… imagine how productive you would be if you had three energy drinks a day." | Holds up 3 fingers twice (9.5–11 s and 13.5–15 s) |
+| 16.00–18.00 | **Payoff** (no words) | — | Grabs a can at 16.3 s and drinks it until the end. No caption. |
+| — | **CTA** | None | None |
 
-The last shot (from 32.63 s) is the same wide dish shot the video opens on: the dish slides out to the left, and the opening slides it back in from the left, so the reel loops back into its own hook.
-
-The opening title says 560 Cals and the payoff says 558 CALS. That's a small mismatch in the original.
+The video ends mid-drink, then loops straight back to "If you need an energy drink…". The opening line works as a punchline to the drinking, which encourages a rewatch.
 
 ## Edit style
 
 ### Pace
 
-- **Measured:** 36 cuts in 33.1 s, which is **10.9 cuts per 10 s**. Shots average **0.92 s**.
-  - One of those cuts is at 0.067 s: the first 2 frames are a different wide shot, probably a cover frame. Without it the rate is 10.6 cuts per 10 s.
-- **Measured, cuts per 10 s:**
-
-  | 0–10 s | 10–20 s | 20–30 s | 30–33 s |
-  |---|---|---|---|
-  | 10 | 11 | 13 | 2 |
-
-  The pace speeds up through the recipe and drops for the CTA, which holds one shot for 2.1 s.
-- **Measured:** **307 words per minute** (169 words in 33.0 s). That is very fast, about twice normal talking pace. There is no pause longer than a quarter of a second.
+- **Measured:** **0 cuts** in 18.0 s, so **0 cuts per 10 s**. It's a single take.
+  - The car's headliner and sun visor stay still all video (median frame change 0.03).
+  - I checked the six biggest frame-change spikes frame by frame. Each lined up with a caption change, not a jump cut.
+- **Measured:** **53 words**.
+  - That's **199 words per minute** across the talking (0.00–16.00 s), or 177 across the whole 18 s.
+  - That's a normal, conversational pace. It's much slower than the 307 words per minute of the cooking reel, because the jokes rely on pauses of about 1 s at 5.1, 8.8 and 10.8 s.
 
 ### Framing
 
-Mostly top-down or high-angle shots of hands and food on a wooden table, with the glass dish filling the middle of the frame.
-
-The hero shots at the start and end are low and close, so the frosting layer reads through the glass. One medium shot shows the creator in his kitchen.
-
-### Shot changes
-
-Nearly every new action and quantity gets its own cut.
-
-Many cuts are jump cuts within the same setup, for example at 8.47, 9.43, 11.73, 14.03 and 26.47 s. They trim each action down to its key moment instead of changing angle.
+**Judged by eye:**
+- A medium close-up from a phone held or propped just below eye level.
+- His face sits in the middle of the frame. His cap's top edge is about a third of the way down.
+- The car headliner above his head is plain grey. That gives the captions a clean background.
+- His hands come into the bottom of the frame for gestures, including the 2- and 3-finger counts.
 
 ### Zooms
 
-**Measured.** I first judged "no smooth zooms" by eye, but that was wrong. A later frame-by-frame scale check found smooth digital push-ins on these shots:
-
-| Shot | Zoom |
-|---|---|
-| Spoon digging in (1.3–2.4 s, reused at 28.0–29.1 s) | Steady push-in, +6.5% over 1.1 s |
-| Scoop lift (2.4–3.8 s, reused at 29.1–30.5 s) | Slow push-in, about +2.6%, then the scoop rises toward the lens |
-| Bag reveal (6.7–8.0 s) | Static while the arm reaches in, then about +6% once the bag lands |
-| Frosting spreads (23.6–25.8 s) | Slow push-ins of about +2–3% each |
-
-All other shots are static. There are also jump cuts that punch in on the same shot, at 2.37 and 29.13 s.
-
-The opening isn't a zoom: the dish **slides into frame from the left** across a low, empty table. The last shot is the reverse, with the dish sliding back out to the left, so the reel loops.
+**Measured:** none. The background doesn't move or scale at any point, so there are no digital zooms or punch-ins.
 
 ### Captions
 
-There are **no spoken-word captions.** The only text is a step label per ingredient or instruction, timed to the cuts. The text changes 14 times; the table of labels is under Structure.
+**Measured:** 8 captions, timed to phrases rather than single words.
 
-- **Words per label:** 1–3 words in the headline ("80 GRAMS", "300 ML", "2:00 MINS", "CINNAMON"), with a smaller 2–5-word line underneath ("Fat free Greek Yogurt", "in 45 sec increments").
-- **Case:** headlines are ALL CAPS. Sub-lines are Title or sentence case, except "IN 45 SEC INCREMENTS", which is caps.
-- **Font look:** a heavy, rounded geometric sans, like a black or extra-bold weight (Montserrat or Poppins look). Sub-lines are in a regular weight of a similar sans.
-- **Colour:** white. The opening title has **CINNAMON ROLL in orange** above white CREAM OF RICE.
-- **Outline:** no hard stroke. Each label has a soft dark shadow or glow behind it, which is heaviest on the title.
-- **Position:** centred horizontally, in the top band of the frame, about 10–25% down.
-  - Ingredient labels sit around 12%.
-  - The CTA adds a second label lower down, at about 65% ("COMMENT OTHER IDEAS ⬇️").
-- **Movement:** labels don't animate or move between shots. Each one switches on at a cut and holds until the next label.
-- **Gaps:** some stretches have no label at all: 11.0–12.3, 13.3–14.7, 17.9–18.6 and 20.9–25.8 s.
+| Time (s) | Caption |
+|---|---|
+| 0.00–2.45 | if you need an energy drink to / get through your day |
+| 2.45–4.15 | I just want you to take a step / back |
+| 4.15–5.55 | and think for a second |
+| 6.05–8.05 | imagine how productive you / would be |
+| 8.05–9.35 | if you had two |
+| 9.60–11.35 | if you had three… |
+| 11.35–13.55 | imagine how productive you / would be |
+| 13.55–16.45 | if you had three energy drinks / a day |
 
-### Text hook look and position
+- **Words per caption (measured):** 4 to 9, with an average of about 6. Up to two lines each.
+- **Case:** all lowercase except "I". There's no punctuation except the "…" in "if you had three…", which sets up the pause.
+- **Font look (judged by eye):** a medium-weight rounded sans, like Instagram's own caption font. It's not bold or heavy.
+- **Colour and outline (judged by eye):** white with a thin black outline. There's no box behind it and no word highlighting.
+- **Size (measured):** small. Each line is about 2.4% of the frame height, roughly a third of the size of the cooking reel's labels.
+- **Position (measured):** centred, 23.5–28.7% down the frame, just above his cap.
+- **Movement:** the captions never move or animate. Each one switches on at its phrase. They switch off during the two pauses, and stay off for the payoff from 16.45 s.
 
-A two-line title in the same heavy rounded caps, in orange over white, with macros in small white text underneath. It sits top-centre at about 13–25% down. It stays fixed for the first 6.7 s, across 6 shots.
+### Text hook
+
+There's no separate text hook. The first caption, in the same small style, is the only text.
 
 ### B-roll and graphics
 
-- Everything apart from the eating shot is process b-roll.
-- **Graphics:**
-  - the screenshot of a viewer's comment (5.1–6.7 s)
-  - the ✅ and ⬇️ emoji in the CTA
-  - the discount code over the product shot
-- A brand placement for Elev8 cream of rice, with a creator code, sits right where the recipe starts.
+None. There's no b-roll, stickers, emoji or logos. The energy drink can is a prop in the shot, and its brand isn't readable in the stills.
 
 ### Music and sound effects
 
 I can't hear the audio. This is what the numbers show:
 
-- **Measured loudness:** −14.6 LUFS integrated, loudness range 2.6 LU, true peak +0.4 dBFS.
-  - A range that narrow means heavily compressed, evenly loud audio, mastered to roughly Instagram's level.
-  - Peaks slightly over 0 can clip a little.
-- **Measured stereo:** left and right are almost identical (correlation 0.991). The side signal is 24 dB below the middle.
-  - That's essentially a mono voice. Most music tracks are clearly stereo, so there's no strong stereo music bed.
-- **Measured pauses:** the 8 gaps between phrases are only 0.15–0.24 s long. Their level is 0–10 dB below the speech.
-  - That's too short to tell a quiet music bed from the voice tailing off.
-- **Measured beat:** the beat check found only a weak pulse (strength 0.03, near 126 BPM). That isn't enough to show a steady music beat.
-- **Measured bass and treble:** from about 21 to 30 s the low end and the highs both rise (low end share 0.04–0.05 against 0.01–0.03 earlier). That is during the frosting, spreading and cereal shots.
-- **My guess:** voiceover-led audio with either no music or a very quiet mono bed. The 21–30 s bump could be real food sounds (cereal pouring, spoon on glass) or music swelling toward the payoff; I can't tell which.
+- **Measured loudness:** −14.5 LUFS integrated, loudness range 4.0 LU, true peak −0.8 dBFS. That's roughly Instagram's level, and less compressed than the cooking reel (2.6 LU).
+- **Measured stereo:** left and right correlate at 0.891. Side level is −29.8 dB during speech, but drops to about −55 dB in the pauses.
+  - So the only stereo content comes in while he's speaking.
+  - That fits a phone mic recording his voice, not a stereo music track.
+- **Measured pauses:**
+
+  | Pause | Level | Bass share (below 150 Hz) |
+  |---|---|---|
+  | 5.1–6.1 s | −33 dB | 0.3 |
+  | 8.8–9.7 s | −22.5 dB | 0.4 |
+  | 10.8–11.5 s | −24 dB | 0.3 |
+
+  None of them has any energy above 4 kHz.
+- **Measured, drinking section (16–18 s):** a steady −24 to −25 dB, with 78% of the energy below 150 Hz and nothing above 4 kHz.
+- **Measured beat:** only a weak pulse (strength 0.08). That's not enough to show a music beat.
+- **My guess:** no music and no added sound effects. The low, mono rumble in the pauses and under the drinking sounds like car or engine background noise, possibly with gulping. Because the pause levels vary between −22 and −33 dB, I don't think a music bed was added.
 
 ## Why it worked
 
-1. **It shows the reward first.**
-   - The first 4.5 s are the finished dessert: frosting, cereal and a spoon pulling a thick scoop.
-   - "560 Cals | 50g Protein" is on screen the whole time.
-   - The voice line about cheating on your diet sets up a craving, and the picture answers it before anyone has a reason to scroll.
-2. **It's a recipe you can follow and want to save.**
-   - Every ingredient has an exact amount on screen (80 g, 300 ml, 175 g, 1 scoop, 15 g, 2:00, 45 s), switched on with the cut that shows it.
-   - That makes "SAVE THIS ✅" a natural ask. You can't make it from memory after one watch.
-3. **There's no dead time.**
-   - 307 words per minute, a cut every 0.92 s and no pause longer than 0.24 s fit a whole recipe into 33 s.
-   - The final shot matches the opening shot, so the reel loops cleanly. Repeat views and watch time both benefit.
-
-The comment-reply sticker adds social proof: viewers are asking for these. The CTA ("comment other ideas") then asks for more of the same comments.
+1. **The bait-and-switch pays off in the last 2 seconds.**
+   - For 16 seconds it sounds like a lecture against energy drinks. "If you had two… if you had three…" gives away the joke slowly.
+   - Then he chugs a can with no words and no caption.
+   - The joke only works if you watch to the end, which helps watch time. It also suits being shared to friends who drink energy drinks.
+2. **The pauses are the edit.**
+   - With no cuts, the timing comes from about 1-second silences before "Imagine…" and after "two" and "three…".
+   - The captions drop out during the first two of those pauses, so the screen goes quiet as well.
+   - The finger counts give the escalation something to look at.
+3. **It's short and loops.**
+   - At 18 s, it ends mid-drink and restarts on "If you need an energy drink to get through your day". The opening line then reads as a punchline to what you just saw.
+   - That encourages rewatching, which helps watch time on a short reel.
 
 ## CTA
 
-Spoken, 30.32–33.00 s: **"Save this for later and comment down any other food ideas you want me to make."**
-
-On screen: **SAVE THIS ✅** from 30.6 s, plus **COMMENT OTHER IDEAS ⬇️** from 31.3 s to the end.
-
-There's also a softer sales ask earlier: **"Code: JADEN 10% off"** on the product shot, 7.1–8.0 s. It is not spoken.
+**There isn't one.** He doesn't ask viewers to do anything, either spoken or on screen. The joke is meant to drive shares and comments on its own.
 
 ## Measured vs judged by eye
 
 **Measured:**
 
 - **Cuts:**
-  - Every frame was scored by how much the middle of the picture changed. The top band was left out so text changes didn't count.
-  - All 46 candidates were then checked against before-and-after stills, plus frame-by-frame strips for the 6 borderline ones.
-  - 36 were kept. 10 were rejected as motion or a text change in the same shot: 3.23, 5.07, 5.80, 7.10, 12.83, 13.03, 15.23, 17.43, 19.77 and 30.00 s.
-  - 19.77 s was a close call; I judged it motion blur rather than a cut.
-  - A still is saved at every kept cut.
-- **Cut and word rates:** cuts per 10 s, average shot length, and words per minute (from Whisper word timings, with the transcript checked against the stills).
-- **Label timings:** when each label switches on and off, measured from the amount of white text in the top band every 0.1 s.
-- **Audio:** loudness, loudness range, true peak, stereo correlation, pause levels, beat strength and the bass/treble shares.
+  - I checked frame-to-frame change across the face area and the background at 60 fps, and scene detection found nothing.
+  - I looked at the six biggest spikes frame by frame; all were caption changes or gestures.
+  - Result: 0 cuts.
+- **Word rate:** 53 words, 199 words per minute while talking (Whisper word timings, checked against the captions).
+- **Captions:** 8 captions, timed every 0.05 s from the white text in the caption band. Their position and line height were measured on full-resolution frames.
+- **Zooms:** none, because the background stays still.
+- **Audio:** loudness, loudness range, true peak, stereo correlation and side level, pause levels and their bass and treble shares, and beat strength.
 
 **Judged by eye:**
 
+- the format and setting
+- the framing and camera height
 - the font family and weight
-- the shadow style
-- the label positions, given as percentages
-- the framing and angles
-- what counts as a jump cut or a punch-in
-- what the creator is doing in the eating shot
-- the commenter's text, which is cut off in the frame
-- whether there's music or food sounds: a guess, as explained above
-
-**One limit:** "Elevate" in the transcript is how Whisper heard the brand. The bag on screen reads **Elev8**.
+- the outline style
+- the hand gestures and when he grabs the can
+- that the hook is a bait-and-switch
+- that the low rumble is car background noise rather than music
