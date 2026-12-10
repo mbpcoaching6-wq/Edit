@@ -40,7 +40,8 @@ def label(name,lines):
     p=f'{O}/labels/{name}.png'; out.save(p); return p
 WH=(255,255,255)
 LAB=[ # name, t0, t1, lines
-('title',0.0,6.667,[('HONEY CRUNCH','head',63,271,ORANGE),('CREAM OF RICE','head',65,364,WH),('297 Cals | 73g Carbs','sub',37,462,WH)]),
+('title',0.0,6.667,[('HONEY CRUNCH','head',63,271,ORANGE),('CREAM OF RICE','head',65,364,WH),('300 Cals | 70g Carbs','sub',37,462,WH)]),
+('code',7.1,7.967,[('Code: Myles15','sub',47,296,WH),('15% off at FitFam','sub',47,362,WH)]),
 ('rice',7.967,9.0,[('60 GRAMS','head',51,240,WH),('Applied Nutrition Cream of Rice','sub',38,318,WH)]),
 ('water',9.0,10.033,[('225 ML','head',51,240,WH),('Water','sub',44,318,WH)]),
 ('salt',10.033,11.133,[('Good amount of','sub',36,297,WH),('SALT & CINNAMON','head',46,369,WH)]),
@@ -48,7 +49,7 @@ LAB=[ # name, t0, t1, lines
 ('micro',14.7,17.9,[('MICROWAVE','head',60,288,WH),('IN 45 SEC INCREMENTS','head',32,359,WH)]),
 ('pops',18.6,20.033,[('15 GRAMS','head',51,240,WH),('Rice Pops','sub',44,318,WH)]),
 ('honey',20.033,21.4,[('10 GRAMS','head',51,240,WH),('Honey','sub',44,318,WH)]),
-('cals',21.4,24.667,[('297 CALS','head',56,307,WH),('5g P | 73g C | 1g F','sub',40,389,WH)]),
+('cals',21.4,24.667,[('300 CALS','head',56,307,WH),('5g P | 70g C | 1g F','sub',40,389,WH)]),
 ('save',24.733,27.267,[('SAVE THIS','head',47,300,WH),('✅','emoji',58,372,None)]),
 ('comment',25.433,27.267,[('COMMENT OTHER IDEAS','head',38,1205,WH),('⬇️⬇️','emoji',50,1268,None)]),
 ]
