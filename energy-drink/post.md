@@ -1,22 +1,13 @@
 # Energy drink reel – post notes
 
 ## Caption
-Be honest… how many are you on a day? 👀⚡
+Matches the reference reel's caption format: a two-word hook, then a short follow line.
 
-If you need an energy drink just to get through the day, it's not more caffeine you need. It's usually:
+```
+Just imagine…
 
-😴 Better sleep (7–9 hours)
-🍽️ Proper meals with enough protein and carbs
-💧 Enough water
-🚶 Getting outside and moving
-
-Fix those and you won't need one to function. Have one because you enjoy it, not because you can't get through the day without it.
-
-Drop a ⚡ if you're guilty of this 😂
-
-Want help sorting your energy, training and diet? DM me "COACH" 📩
-
-#energydrink #caffeine #fitnesstips #onlinecoach #ukfitness #fatloss #healthyhabits #gymtok #nutritiontips #fitnessmotivation
+Like and Follow for more daily content 💪 appreciate all the support 🙌
+```
 
 ## Music
 The original reel has no music – just his voice. Post it the same way. If you want something, add a trending
