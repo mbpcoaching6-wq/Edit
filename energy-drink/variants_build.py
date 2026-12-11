@@ -30,13 +30,29 @@ def word_layer(ws,cy=0.62,size=96,hl=True):
         col=(255,222,0) if (hl and t.lower() in HI) else (255,255,255)
         d.text((x,size*0.4),t,font=f,fill=col,stroke_width=8,stroke_fill='black'); x+=d.textlength(t+' ',font=f)
     return shadowed(im,6,0.6,3),(0,int(cy*H-im.height/2))
+def is_emo(c): return ord(c)>=0x1F000 or c in '⚠⚡\ufe0f'
+def runs(t):
+    out=[]
+    for c in t:
+        e=is_emo(c)
+        if c=='\ufe0f': continue
+        if out and out[-1][1]==e and not e: out[-1][0]+=c
+        else: out.append([c,e])
+    return out
+def emo_glyph(c,size):
+    e=Image.new('RGBA',(160,160),(0,0,0,0)); ImageDraw.Draw(e).text((80,80),c,font=ImageFont.truetype(EMO,109),embedded_color=True,anchor='mm')
+    e=e.crop(e.getbbox()); k=size/e.height; return e.resize((max(1,int(e.width*k)),size),Image.LANCZOS)
 def box_layer(lines,cy,size=50,font=BOLD,fg='black',bg='white'):
-    f=ImageFont.truetype(font,size); pad=22; lh=int(size*1.42)
+    f=ImageFont.truetype(font,size); pad=22; lh=int(size*1.42); es=int(size*0.95)
     im=Image.new('RGBA',(W,lh*len(lines)+30),(0,0,0,0)); d=ImageDraw.Draw(im)
     for k,t in enumerate(lines):
-        tw=d.textlength(t,font=f); y=10+k*lh
-        d.rounded_rectangle((W/2-tw/2-pad,y,W/2+tw/2+pad,y+lh),14,fill=bg)
-    for k,t in enumerate(lines): d.text((W/2,10+k*lh+lh/2),t,font=f,fill=fg,anchor='mm',embedded_color=True)
+        rs=runs(t); widths=[(emo_glyph(c,es).width if e else d.textlength(c,font=f)) for c,e in rs]
+        tw=sum(widths); y=10+k*lh; x=W/2-tw/2
+        d.rounded_rectangle((x-pad,y,x+tw+pad,y+lh),14,fill=bg)
+        for (c,e),w in zip(rs,widths):
+            if e: g=emo_glyph(c,es); im.alpha_composite(g,(int(x),int(y+lh/2-es/2)))
+            else: d.text((x,y+lh/2),c,font=f,fill=fg,anchor='lm')
+            x+=w
     return im,(0,int(cy*H-im.height/2))
 def emoji_row(n,cy=0.72,sz=150):
     e=Image.new('RGBA',(160,160),(0,0,0,0)); ImageDraw.Draw(e).text((80,80),'⚡',font=ImageFont.truetype(EMO,109),embedded_color=True,anchor='mm')
