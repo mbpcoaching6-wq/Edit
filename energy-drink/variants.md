@@ -24,3 +24,19 @@ Trial reels go to non-followers only. After 24–72 hours, compare in Insights:
 
 Run the winning hook with the winning pacing on the main feed. Nobody can promise a reel goes viral.
 This setup is for finding what this audience responds to.
+
+## Trial reel schedule (@mylesbrown_fitness, via Blotato)
+Trial reels; you choose when to share each one to followers. Caption on all: "Just imagine… / Like and Follow for more daily content 💪 appreciate all the support 🙌". Times are UK time.
+
+| Version | Goes out |
+|---|---|
+| v01_control | Fri 11 Dec 21:45 |
+| v02_tight_cut | Fri 11 Dec 22:15 |
+| v03_tight_1.15x | Sat 12 Dec 12:07 |
+| v04_word_captions | Sat 12 Dec 19:07 |
+| v05_punch_zooms | Sun 13 Dec 12:07 |
+| v06_cold_open | Sun 13 Dec 19:07 |
+| v07_pov_hook | Mon 14 Dec 12:07 |
+| v08_counter | Mon 14 Dec 19:07 |
+| v09_question | Tue 15 Dec 12:07 |
+| v10_fast_loop | Tue 15 Dec 19:07 |
