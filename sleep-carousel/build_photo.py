@@ -71,7 +71,7 @@ slides=[
  [('k','#5'),('h','Keep your room cool and dark'),('gap',18),('p','**Make your bedroom dark** and comfortably cool.'),('gap',30),('p','**Around 19°C works** well for many people.'),('gap',30),('p','__A cooler room__ can help you sleep better.')],
  [('k','#6'),('h','Be mindful of alcohol'),('gap',18),('p','Alcohol might make you feel sleepy, but it can **interrupt your sleep** and reduce its overall quality.'),('gap',30),('p','__Falling asleep faster__ doesn’t mean sleeping better.')],
  [('k','#7'),('h','Nap wisely or skip it'),('gap',18),('p','If you need a nap, **take it earlier in the day** and keep it short (10–30 minutes).'),('gap',30),('p','**Long or late naps** may make nighttime sleep harder.'),('gap',30),('p','__Don’t sacrifice tonight’s sleep__ to recover today.')],
- [('p','**Want help fixing your sleep, training and diet?**'),('gap',20),('p','Comment “SLEEP” and I’ll send you a message.')],
+ [('p','Comment **“SLEEP”** and I’ll send you my full **sleep maxing protocol.**')],
 ]
 for i,s in enumerate(slides): compose(block(s)).save(f'{OUT}/{i+1:02d}.jpg',quality=95)
 print('ok')
