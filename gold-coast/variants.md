@@ -24,3 +24,15 @@ Measured by comparing it with the raw clip from Drive ("Gold Coast larp", 36.8 s
 | 10 | gc10_progress_bar | Progress bar along the bottom edge of the picture |
 
 Captions use the medium.en transcript, which hears "larp", "yap" and "McLarens" correctly.
+
+## Trial schedule (UK time, trial reels, manual graduation, caption "Last one is the best 🤓")
+| Date | 13:52 | 17:22 |
+|---|---|---|
+| Sat 12 Dec | gc01 tight cut | gc02 1.1× |
+| Sun 13 Dec | gc03 POV hook | gc04 cafés hook |
+| Mon 14 Dec | gc05 ranked labels | gc06 word captions |
+| Tue 15 Dec | gc07 pros/cons | gc08 last is best |
+| Wed 16 Dec | gc09 stacked | gc10 progress bar |
+
+Placed between the energy drink, cream of rice and habits trials already booked on those days.
+Compare views, average watch time and shares after 48–72 h; graduate the winner manually.
