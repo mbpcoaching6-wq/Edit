@@ -44,3 +44,19 @@ Save this so you've got it for the new year 📌
 
 Which one do you skip the most? 👇
 ```
+
+## Music (track A for both, made with Higgsfield / ElevenLabs Music, royalty-free, about 13 credits)
+- Cream of rice: warm light lo-fi, 80 BPM, about 13 dB under the voiceover with extra dip while speaking, 0.6 s fade-out.
+  Based on the reference reel, which measured as a steady quiet music bed only a few dB under the voice.
+- Habits: bright house-pop, measured 120.1 BPM, sped up about 5% so a beat lands on both page changes
+  (4.4 s and 8.2 s; recalculated for the 1.1× version). Ducks under the spoken line, about 3 dB under voice level after.
+- Rebuild: `trials/music_mix.py` (mix(video, track, 'cor'|'hab', speed, out)).
+
+## Trial reel schedule (@mylesbrown_fitness, UK time, share to followers manually)
+| Day | Cream of rice 09:37 | Habits 10:52 | Cream of rice 15:37 | Habits 20:52 |
+|---|---|---|---|---|
+| Sat 12 Dec | cor01_control | hab01_control | cor02_1.1x | hab02_montserrat_p2 |
+| Sun 13 Dec | cor03_1.2x | hab03_dmsans_p3 | cor04_hook_dessert | hab04_outfit_p132 |
+| Mon 14 Dec | cor05_hook_only_recipe | hab05_nunito_p213 | cor06_hook_cereal_bar | hab06_1.1x |
+| Tue 15 Dec | cor07_progress_bar | hab07_screenshot | cor08_save_hook | hab08_which_skip |
+| Wed 16 Dec | cor09_fast_hook_bar | hab09_progress_bar | cor10_preworkout_hook | hab10_save_2027 |
