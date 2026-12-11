@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont
 S='/tmp/claude-0/s/471695945480/scratchpad'; SRC=S+'/gc_dl/gc.mp4'; OUT=S+'/out/gold_coast'; os.makedirs(OUT,exist_ok=True)
 src=open('/tmp/claude-0/s/471695945480/scripts/var_build.py').read().split('# ---------- variant definitions')[0]
 src=src.replace("WORDS=[(w['w'].strip(),w['s'],w['e']) for s in json.load(open(S+'/ed/tx.json'))['segments'] for w in s['words']]","WORDS=[]")
-ns={}; exec(src,ns); shadowed,runs,emo_glyph,word_layer,box_layer=ns['shadowed'],ns['runs'],ns['emo_glyph'],ns['word_layer'],ns['box_layer']
+ns={}; exec(src,ns); ns['is_emo']=lambda c: ord(c)>=0x1F000 or c in '⚠⚡☕✅❌🏆\ufe0f'; shadowed,runs,emo_glyph,word_layer,box_layer=ns['shadowed'],ns['runs'],ns['emo_glyph'],ns['word_layer'],ns['box_layer']
 W,H,FPS=1080,1920,30
 COND=S+'/npm3/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-'
 WORDS=[(m.group(1),float(m.group(2)),float(m.group(3))) for m in re.finditer(r'(\S+)\[([\d.]+)-([\d.]+)\]',open(S+'/gc/raw_tx3.txt').read())]
