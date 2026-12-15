@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IT;font-weight:500;src:url(fonts/inter-tight-latin-500-normal.woff2)}
+@font-face{font-family:IT;font-weight:500;font-style:italic;src:url(fonts/inter-tight-latin-500-italic.woff2)}
+@font-face{font-family:IT;font-weight:700;src:url(fonts/inter-tight-latin-700-normal.woff2)}
+@font-face{font-family:IT;font-weight:800;src:url(fonts/inter-tight-latin-800-normal.woff2)}
+@font-face{font-family:IT;font-weight:900;src:url(fonts/inter-tight-latin-900-normal.woff2)}
+@font-face{font-family:DM;font-weight:500;src:url(fonts/dm-sans-500.woff)}
+@font-face{font-family:DM;font-weight:600;src:url(fonts/dm-sans-600.woff)}
+:root{--g:#36D33F;--ink:#0d0d0d;--grey:#ececec}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+.s{width:1080px;height:1350px;background:#fff;position:relative;overflow:hidden;color:var(--ink);font-family:DM;margin-bottom:20px}
+.brand{position:absolute;left:64px;top:56px;font-family:IT;font-weight:900;font-size:30px;letter-spacing:.02em;display:flex;align-items:center;gap:12px}
+.brand i{display:inline-block;width:16px;height:16px;background:var(--g);border-radius:4px}
+.pg{position:absolute;right:60px;top:52px;font-family:IT;font-weight:700;font-size:24px;color:#fff;background:#8a8a8a;border-radius:30px;padding:8px 20px}
+.foot{position:absolute;bottom:52px;left:0;right:0;text-align:center;font-family:IT;font-weight:800;font-size:24px;color:#c4c4c4;letter-spacing:.04em}
+.hl{background:linear-gradient(transparent 38%,var(--g) 38%,var(--g) 92%,transparent 92%);padding:0 6px;margin:0 -6px}
+.box{background:var(--g);display:inline-block;padding:0 14px 4px;margin-left:-6px}
+/* cover */
+.cover h1{position:absolute;left:84px;right:30px;top:180px;font-family:IT;font-weight:900;font-size:100px;line-height:.98;letter-spacing:-.045em;z-index:3}
+.cover .photo{position:absolute;left:0;right:0;bottom:0;height:900px;background:url(cover_bw.jpg) center 18%/cover;z-index:1;-webkit-mask-image:linear-gradient(transparent 0,#000 42%);mask-image:linear-gradient(transparent 0,#000 42%)}
+.cover .fade{position:absolute;left:0;right:0;bottom:560px;height:260px;background:linear-gradient(#fff,rgba(255,255,255,0));z-index:2}
+.swipe{position:absolute;right:60px;bottom:52px;z-index:4;font-family:IT;font-weight:800;font-size:28px;color:#fff;background:rgba(0,0,0,.6);padding:12px 26px;border-radius:40px;backdrop-filter:blur(4px)}
+/* content */
+.c{position:absolute;left:84px;right:84px;top:190px}
+.t{font-family:IT;font-weight:900;font-size:98px;letter-spacing:-.05em;line-height:1.05;white-space:nowrap}
+.sub{font-family:IT;font-style:italic;font-weight:500;font-size:40px;color:#333;margin-top:18px;letter-spacing:-.01em}
+.row{display:flex;align-items:center;gap:28px;margin-top:110px}
+.card{flex:1;border-radius:22px;padding:28px 30px 34px;background:var(--grey)}
+.card.g{background:var(--g)}
+.card small{display:block;font-family:DM;font-weight:500;font-size:28px;color:#444;margin-bottom:8px}
+.card b{font-family:IT;font-weight:900;font-size:68px;letter-spacing:-.04em}
+.arrow{font-size:52px}
+.fix{margin-top:64px;background:var(--g);border-radius:22px;padding:36px 40px}
+.fix .k{font-family:IT;font-weight:800;font-size:30px;letter-spacing:.02em}
+.fix p{font-family:IT;font-weight:700;font-size:40px;letter-spacing:-.02em;line-height:1.25;margin-top:10px}
+.note{font-family:DM;font-weight:500;font-size:34px;color:#333;margin-top:48px;line-height:1.4}
+.lab{font-family:IT;font-weight:800;font-size:34px;margin-top:100px}
+.rir{display:flex;gap:16px;margin-top:22px}
+.rir div{flex:1;height:126px;border-radius:16px;background:var(--grey);display:flex;align-items:center;justify-content:center;font-family:IT;font-weight:900;font-size:64px;color:#9a9a9a}
+.rir div.on{background:var(--g);color:var(--ink)}
+.ends{display:flex;justify-content:space-between;font-family:DM;font-weight:600;font-size:28px;color:#555;margin-top:14px}
+.th{display:flex;justify-content:space-between;font-family:DM;font-weight:600;font-size:26px;letter-spacing:.12em;color:#777;margin:96px 26px 16px}
+.tr{display:flex;justify-content:space-between;align-items:center;background:var(--grey);border-radius:16px;padding:0 30px;height:96px;margin-bottom:14px;font-family:IT;font-weight:800;font-size:38px}
+.tr.g{background:var(--g)}
+.big{font-family:IT;font-weight:900;font-size:230px;color:var(--g);letter-spacing:-.06em;line-height:.9;margin-top:90px}
+.bar{display:flex;height:116px;border-radius:18px;overflow:hidden;margin-top:22px;font-family:IT;font-weight:800;font-size:34px}
+.bar div{display:flex;align-items:center;justify-content:center}
+.cta h2{font-family:IT;font-weight:900;font-size:96px;letter-spacing:-.05em;line-height:1.02}
+.list{margin-top:60px}
+.list div{display:flex;align-items:center;gap:22px;font-family:IT;font-weight:800;font-size:44px;letter-spacing:-.02em;padding:22px 0;border-bottom:2px solid #eee}
+.list span{width:54px;height:54px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;font-size:30px}
+</style></head><body>
+
+<section class="s cover" id="s1">
+  <div class="brand"><i></i>MYLES BROWN FITNESS</div><div class="pg">1/7</div>
+  <h1>more reps don’t build more muscle.<br><span class="box">this does.</span></h1>
+  <div class="photo"></div>
+  <div class="swipe">swipe →</div>
+</section>
+
+<section class="s" id="s2">
+  <div class="pg">2/7</div>
+  <div class="c">
+    <div class="t">1. <span class="hl">progressive overload</span></div>
+    <div class="sub">lifting slightly more than last time.</div>
+    <div class="row">
+      <div class="card"><small>last week</small><b>60 kg × 8</b></div>
+      <div class="arrow">→</div>
+      <div class="card g"><small>this week</small><b>60 kg × 9</b></div>
+    </div>
+    <div class="fix"><div class="k">THE FIX</div><p>one more rep or a little more weight than last time.</p></div>
+    <div class="note">that’s the signal your body needs to grow.</div>
+  </div>
+  <div class="foot">@mylesbrown_fitness</div>
+</section>
+
+<section class="s" id="s3">
+  <div class="pg">3/7</div>
+  <div class="c">
+    <div class="t">2. <span class="hl">proximity to failure</span></div>
+    <div class="sub">the last 2–3 reps of a set do the most work.</div>
+    <div class="lab">reps in reserve (RIR)</div>
+    <div class="rir"><div>5</div><div>4</div><div class="on">3</div><div class="on">2</div><div class="on">1</div><div class="on">0</div></div>
+    <div class="ends"><span>too easy</span><span>failure</span></div>
+    <div class="fix"><div class="k">THE FIX</div><p>train every working set with 0–3 reps in reserve.</p></div>
+    <div class="note">comfortable sets build nothing.</div>
+  </div>
+  <div class="foot">@mylesbrown_fitness</div>
+</section>
+
+<section class="s" id="s4">
+  <div class="pg">4/7</div>
+  <div class="c">
+    <div class="t">3. <span class="hl">enough protein</span></div>
+    <div class="sub">1.6–2.2 g per kg of bodyweight, every day.</div>
+    <div class="th"><span>BODYWEIGHT</span><span>PROTEIN A DAY</span></div>
+    <div class="tr"><span>60 kg</span><span>96–132 g</span></div>
+    <div class="tr"><span>70 kg</span><span>112–154 g</span></div>
+    <div class="tr g"><span>80 kg</span><span>128–176 g</span></div>
+    <div class="tr"><span>90 kg</span><span>144–198 g</span></div>
+    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:38px">no protein = <span class="hl">nothing to build with.</span></div>
+  </div>
+  <div class="foot">@mylesbrown_fitness</div>
+</section>
+
+<section class="s" id="s5">
+  <div class="pg">5/7</div>
+  <div class="c">
+    <div class="t">4. <span class="hl">enough carbs</span></div>
+    <div class="sub">they’re the fuel for every hard set.</div>
+    <div class="lab" style="margin-top:90px">daily calories</div>
+    <div class="bar"><div style="width:55%;background:var(--g)">carbs 55%</div><div style="width:25%;background:#c9c9c9">protein 25%</div><div style="width:20%;background:var(--grey)">fat 20%</div></div>
+    <div class="big" style="font-size:200px;margin-top:70px">60–80g</div>
+    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:40px;margin-top:14px">of carbs <span class="hl">1 hour before</span> your workout</div>
+    <div class="note">roughly 50–60% of your daily calories from carbs.</div>
+  </div>
+  <div class="foot">@mylesbrown_fitness</div>
+</section>
+
+<section class="s" id="s6">
+  <div class="pg">6/7</div>
+  <div class="c">
+    <div class="t">5. <span class="hl">good sleep</span></div>
+    <div class="sub">your body does its repair work while you sleep.</div>
+    <div class="big">7–9</div>
+    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:42px;margin-top:10px">hours of sleep every night</div>
+    <div class="fix"><div class="k">REMEMBER</div><p>you don’t grow in the gym. you grow while you rest.</p></div>
+    <div class="note">same bedtime, dark cool room, no screens for the last 30 minutes.</div>
+  </div>
+  <div class="foot">@mylesbrown_fitness</div>
+</section>
+
+<section class="s cta" id="s7">
+  <div class="pg">7/7</div>
+  <div class="c">
+    <h2>stop adding reps.<br><span class="box">start doing this.</span></h2>
+    <div class="list">
+      <div><span>1</span>progressive overload</div>
+      <div><span>2</span>0–3 reps in reserve</div>
+      <div><span>3</span>1.6–2.2 g protein per kg</div>
+      <div><span>4</span>carbs before you train</div>
+      <div><span>5</span>7–9 hours of sleep</div>
+    </div>
+    <div class="fix" style="margin-top:56px"><div class="k">WANT THIS BUILT FOR YOU?</div><p>DM me “COACHING” and I’ll show you how it works.</p></div>
+  </div>
+  <div class="foot">save this for your next session 📌</div>
+</section>
+
+</body></html>

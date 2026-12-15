@@ -25,7 +25,7 @@ body{background:#888}
 .swipe{position:absolute;right:60px;bottom:52px;z-index:4;font-family:IT;font-weight:800;font-size:28px;color:#fff;background:rgba(0,0,0,.6);padding:12px 26px;border-radius:40px;backdrop-filter:blur(4px)}
 /* content */
 .c{position:absolute;left:84px;right:84px;top:190px}
-.t{font-family:IT;font-weight:900;font-size:98px;letter-spacing:-.05em;line-height:1.05;white-space:nowrap}
+.t{font-family:IT;font-weight:900;font-size:90px;letter-spacing:-.05em;line-height:1.05;white-space:nowrap}
 .sub{font-family:IT;font-style:italic;font-weight:500;font-size:40px;color:#333;margin-top:18px;letter-spacing:-.01em}
 .row{display:flex;align-items:center;gap:28px;margin-top:110px}
 .card{flex:1;border-radius:22px;padding:28px 30px 34px;background:var(--grey)}
@@ -52,16 +52,41 @@ body{background:#888}
 .list{margin-top:60px}
 .list div{display:flex;align-items:center;gap:22px;font-family:IT;font-weight:800;font-size:44px;letter-spacing:-.02em;padding:22px 0;border-bottom:2px solid #eee}
 .list span{width:54px;height:54px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;font-size:30px}
+
+/* photo theme */
+.s{background:#0b0b0b;color:#fff}
+.bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;z-index:0}
+.ov{position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.62) 40%,rgba(0,0,0,.66) 70%,rgba(0,0,0,.85))}
+.c,.pg,.foot,.brand,.cover h1{z-index:3}
+.c{position:absolute}
+.sub{color:#e6e6e6}.note{color:#dcdcdc}
+.hl{background:none;color:var(--g);padding:0;margin:0}
+.box{color:var(--ink)}
+.card,.tr,.rir div{background:rgba(255,255,255,.13);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff}
+.card small{color:#cfcfcf}
+.card.g,.tr.g,.rir div.on{background:var(--g);color:var(--ink)}
+.card.g small{color:#1d4d20}
+.rir div{color:#bdbdbd}
+.fix{color:var(--ink)}
+.ends,.th{color:#c8c8c8}
+.list div{border-bottom:2px solid rgba(255,255,255,.18)}
+.list span{color:var(--ink)}
+.pg{background:rgba(255,255,255,.22);backdrop-filter:blur(8px)}
+.foot{color:rgba(255,255,255,.7)}
+.bar div{color:var(--ink)}
+.cover .bg{top:300px;background-position:center top;-webkit-mask-image:linear-gradient(transparent 0,#000 30%);mask-image:linear-gradient(transparent 0,#000 30%)}
+.cover .ov{background:linear-gradient(rgba(0,0,0,0) 60%,rgba(0,0,0,.55))}
 </style></head><body>
 
 <section class="s cover" id="s1">
+  <div class="bg" style="background-image:url(ph/cover.jpg);background-position:center top"></div><div class="ov"></div>
   <div class="brand"><i></i>MYLES BROWN FITNESS</div><div class="pg">1/7</div>
   <h1>more reps don’t build more muscle.<br><span class="box">this does.</span></h1>
-  <div class="photo"></div>
-  <div class="swipe">swipe →</div>
+    <div class="swipe">swipe →</div>
 </section>
 
 <section class="s" id="s2">
+  <div class="bg" style="background-image:url(ph/s2.jpg);background-position:center 30%"></div><div class="ov"></div>
   <div class="pg">2/7</div>
   <div class="c">
     <div class="t">1. <span class="hl">progressive overload</span></div>
@@ -78,6 +103,7 @@ body{background:#888}
 </section>
 
 <section class="s" id="s3">
+  <div class="bg" style="background-image:url(ph/s3.jpg);background-position:center 35%"></div><div class="ov"></div>
   <div class="pg">3/7</div>
   <div class="c">
     <div class="t">2. <span class="hl">proximity to failure</span></div>
@@ -92,6 +118,7 @@ body{background:#888}
 </section>
 
 <section class="s" id="s4">
+  <div class="bg" style="background-image:url(ph/s4.jpg);background-position:center 18%"></div><div class="ov"></div>
   <div class="pg">4/7</div>
   <div class="c">
     <div class="t">3. <span class="hl">enough protein</span></div>
@@ -101,12 +128,13 @@ body{background:#888}
     <div class="tr"><span>70 kg</span><span>112–154 g</span></div>
     <div class="tr g"><span>80 kg</span><span>128–176 g</span></div>
     <div class="tr"><span>90 kg</span><span>144–198 g</span></div>
-    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:38px">no protein = <span class="hl">nothing to build with.</span></div>
+    <div class="note" style="font-family:IT;font-weight:800;color:#fff;font-size:38px">no protein = <span class="hl">nothing to build with.</span></div>
   </div>
   <div class="foot">@mylesbrown_fitness</div>
 </section>
 
 <section class="s" id="s5">
+  <div class="bg" style="background-image:url(ph/s5.jpg);background-position:center 25%"></div><div class="ov"></div>
   <div class="pg">5/7</div>
   <div class="c">
     <div class="t">4. <span class="hl">enough carbs</span></div>
@@ -114,19 +142,20 @@ body{background:#888}
     <div class="lab" style="margin-top:90px">daily calories</div>
     <div class="bar"><div style="width:55%;background:var(--g)">carbs 55%</div><div style="width:25%;background:#c9c9c9">protein 25%</div><div style="width:20%;background:var(--grey)">fat 20%</div></div>
     <div class="big" style="font-size:200px;margin-top:70px">60–80g</div>
-    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:40px;margin-top:14px">of carbs <span class="hl">1 hour before</span> your workout</div>
+    <div class="note" style="font-family:IT;font-weight:800;color:#fff;font-size:40px;margin-top:14px">of carbs <span class="hl">1 hour before</span> your workout</div>
     <div class="note">roughly 50–60% of your daily calories from carbs.</div>
   </div>
   <div class="foot">@mylesbrown_fitness</div>
 </section>
 
 <section class="s" id="s6">
+  <div class="bg" style="background-image:url(ph/s6.jpg);background-position:center 45%"></div><div class="ov"></div>
   <div class="pg">6/7</div>
   <div class="c">
     <div class="t">5. <span class="hl">good sleep</span></div>
     <div class="sub">your body does its repair work while you sleep.</div>
     <div class="big">7–9</div>
-    <div class="note" style="font-family:IT;font-weight:800;color:var(--ink);font-size:42px;margin-top:10px">hours of sleep every night</div>
+    <div class="note" style="font-family:IT;font-weight:800;color:#fff;font-size:42px;margin-top:10px">hours of sleep every night</div>
     <div class="fix"><div class="k">REMEMBER</div><p>you don’t grow in the gym. you grow while you rest.</p></div>
     <div class="note">same bedtime, dark cool room, no screens for the last 30 minutes.</div>
   </div>
@@ -134,6 +163,7 @@ body{background:#888}
 </section>
 
 <section class="s cta" id="s7">
+  <div class="bg" style="background-image:url(ph/s7.jpg);background-position:center 22%"></div><div class="ov"></div>
   <div class="pg">7/7</div>
   <div class="c">
     <h2>stop adding reps.<br><span class="box">start doing this.</span></h2>
