@@ -11,7 +11,7 @@ CTA: follow + DM "COACHING". Interview answers: Myles, 16 Dec 2026.
 | 4 | Rising action (failed fixes) | But I had no idea what I was doing. I copied CBum's workouts, my pre-workout was a full pack of donuts, and I dirty bulked on Maccas. I wasn't building muscle. I was just getting fat. And people started making comments about how I looked. | ❌ copying pros ❌ donuts pre-workout ❌ dirty bulking | Pack of donuts, Maccas bag/drive-thru, old bulk photo |
 | 5 | Climax | So I invested in myself and got a coach. For the first time, I had a plan for in the gym and out of it. | I got a coach | Writing a plan / phone with programme, focused training clip |
 | 6 | Falling action | Within a few months, my strength went up like crazy, and people started noticing. | strength ↑ physique ↑ | Heavy sets, then current physique photos (the flex shots) |
-| 7 | Resolution | Now I help people stuck in that same cycle. Because sometimes all it takes is structure and accountability. My client Rain lost over 10 kg in 12 weeks. | Rain: −10 kg in 12 weeks | Coaching on laptop/phone, Rain before/after (with his OK) |
+| 7 | Resolution | Now I help people stuck in that same cycle. Because sometimes all it takes is structure and accountability. My client Reyne lost over 10 kg in 12 weeks. | Reyne: −10 kg in 12 weeks | Coaching on laptop/phone, Reyne before/after (with his OK) |
 | 8 | CTA | Follow, and DM me "COACHING" to start yours. | DM "COACHING" | Him to camera / walking out of the gym |
 
 Trims if over 60 s: drop "And people started making comments about how I looked." and "for in the gym and out of it".
