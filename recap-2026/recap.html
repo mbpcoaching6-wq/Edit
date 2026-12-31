@@ -1,90 +1,38 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:G;font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2)}
-@font-face{font-family:G;font-weight:400;font-style:italic;src:url(fonts/eb-garamond-latin-400-italic.woff2)}
-@font-face{font-family:G;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
-@font-face{font-family:G;font-weight:500;font-style:italic;src:url(fonts/eb-garamond-latin-500-italic.woff2)}
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@font-face{font-family:P;font-weight:400;src:url(fonts/playfair-display-latin-400-normal.woff2)}
+@font-face{font-family:P;font-weight:400;font-style:italic;src:url(fonts/playfair-display-latin-400-italic.woff2)}
+@font-face{font-family:P;font-weight:500;src:url(fonts/playfair-display-latin-500-normal.woff2)}
+@font-face{font-family:P;font-weight:500;font-style:italic;src:url(fonts/playfair-display-latin-500-italic.woff2)}
+@font-face{font-family:G;font-style:italic;font-weight:400;src:url(fonts/eb-garamond-latin-400-italic.woff2)}
 @font-face{font-family:T;font-weight:500;src:url(fonts/inter-tight-latin-500-normal.woff2)}
-@font-face{font-family:T;font-weight:700;src:url(fonts/inter-tight-latin-700-normal.woff2)}
-:root{--cream:#f2eadc;--dim:rgba(242,234,220,.72)}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#555}
-.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#141210;color:var(--cream);margin-bottom:20px;font-family:G}
+:root{--cream:#f4ecdf;--gold:#dcc59c;--dim:rgba(244,236,223,.75)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#555}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#12100e;color:var(--cream);margin-bottom:20px}
 .bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat}
-.sh{position:absolute;inset:0;background:linear-gradient(rgba(10,9,8,.55),rgba(10,9,8,0) 22%,rgba(10,9,8,0) 45%,rgba(10,9,8,.88) 78%,rgba(10,9,8,.96))}
-.grain{position:absolute;inset:-50%;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-.top{position:absolute;top:58px;left:72px;right:72px;display:flex;justify-content:space-between;font-family:T;font-weight:500;font-size:24px;letter-spacing:.28em;text-transform:uppercase;color:var(--dim);z-index:3}
-.txt{position:absolute;left:72px;right:72px;bottom:96px;z-index:3}
-.lab{font-family:T;font-weight:700;font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-bottom:26px;display:flex;align-items:center;gap:18px}
-.lab:before{content:"";width:46px;height:2px;background:var(--dim)}
-h1{font-weight:400;font-size:112px;line-height:.98;letter-spacing:-.015em}
-h2{font-weight:400;font-size:84px;line-height:1.02;letter-spacing:-.01em}
-em{font-style:italic;color:var(--dim)}
-.sm{font-style:italic;font-size:40px;color:var(--dim);margin-top:26px;line-height:1.25}
-.foot{position:absolute;bottom:44px;left:72px;font-family:T;font-weight:500;font-size:20px;letter-spacing:.24em;color:rgba(242,234,220,.5);z-index:3}
-.phones{position:absolute;top:300px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:40px;z-index:3}
-.ph{width:340px;height:620px;border-radius:44px;border:3px solid rgba(242,234,220,.55);background:rgba(20,18,16,.45);backdrop-filter:blur(6px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
-.ph b{font-family:G;font-weight:400;font-size:110px;line-height:1}
-.ph span{font-family:T;font-weight:500;font-size:22px;letter-spacing:.25em;text-transform:uppercase;color:var(--dim)}
-.ph i{font-family:T;font-style:normal;font-size:18px;color:rgba(242,234,220,.4);margin-top:30px}
-.arr{font-family:G;font-style:italic;font-size:70px;color:var(--dim)}
-.shots{position:absolute;top:240px;left:72px;right:72px;z-index:3;display:flex;flex-direction:column;align-items:flex-start}
+.sh{position:absolute;inset:0;background:linear-gradient(rgba(10,9,8,.25),rgba(10,9,8,0) 25%,rgba(10,9,8,0) 42%,rgba(10,9,8,.75) 66%,rgba(10,9,8,.97) 90%)}
+.grain{position:absolute;inset:-50%;opacity:.17;mix-blend-mode:overlay;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.txt{position:absolute;left:60px;right:60px;bottom:90px;text-align:center;z-index:3;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.lab{font-family:T;font-weight:500;font-size:21px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;justify-content:center;gap:22px;margin-bottom:30px;padding-left:.5em}
+.lab i{display:block;width:60px;height:1px;background:var(--gold);opacity:.7}
+.hero{font-family:P;font-weight:400;font-size:150px;line-height:.95;letter-spacing:-.025em}
+.hero.big{font-size:310px;font-style:italic;letter-spacing:-.04em;line-height:.85}
+.subh{font-family:P;font-style:italic;font-weight:400;font-size:52px;color:var(--gold);margin-top:22px;line-height:1.2}
+.sm{font-family:G;font-style:italic;font-size:34px;color:var(--dim);margin-top:26px;line-height:1.3}
+.mid .hero{font-size:300px;line-height:.85}
+.gl{position:absolute;top:62px;left:0;right:0;margin:0;z-index:3}
+.grid{position:absolute;top:120px;left:50%;transform:translateX(-50%);height:1170px;z-index:3;border-radius:6px}
+.shots{position:absolute;top:110px;left:72px;right:72px;z-index:3;display:flex;flex-direction:column;align-items:flex-start}
 .shots img{width:100%;border-radius:26px;box-shadow:0 20px 50px rgba(0,0,0,.45);filter:sepia(.18)}
-.shots span{font-family:T;font-weight:700;font-size:22px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin:0 0 14px 6px}
-.shots .arr{align-self:center;font-size:56px;margin:22px 0 18px;line-height:1}
-.num{position:absolute;top:200px;left:60px;z-index:3;font-family:G;font-weight:400;font-size:420px;line-height:1;letter-spacing:-.03em}
-.num em{font-size:260px}
-.grid{position:absolute;top:116px;left:50%;transform:translateX(-50%);height:1150px;z-index:3}
+.shots span{font-family:T;font-weight:500;font-size:20px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin:0 0 14px 6px}
+.shots .arr{align-self:center;font-family:P;font-size:56px;margin:18px 0 14px;line-height:1;color:var(--gold)}
 </style></head><body>
-
-<section class="s" id="s1"><div class="bg" style="background-image:url(ph/p1.jpg);background-position:center 0%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>01 / 10</span></div>
-<div class="txt"><h1>2026,<br><em>quietly proud.</em></h1><div class="sm">a few things I didn't stop to notice until now.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s2"><div class="bg" style="background-image:url(ph/p2.jpg);background-position:center 8%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>02 / 10</span></div>
-<div class="txt"><div class="lab">on stage</div><h2>competed in 3 bodybuilding shows.<br><em>earned my pro card at 20.</em></h2></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s3"><div class="bg" style="background-image:url(ph/p9.jpg);background-position:center 20%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>03 / 10</span></div>
-<div class="txt"><div class="lab">the leap</div><h2>left in-person training<br>to take my coaching <em>online.</em></h2><div class="sm">scary at the time. it was for the best.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s4"><div class="bg" style="background-image:url(ph/p3.jpg);background-position:center 14%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>04 / 10</span></div>
-<div class="txt"><div class="lab">coaching</div><h2>scaled my business<br>to <em>5 figures.</em></h2><div class="sm">grateful to every client who trusted me with their goals.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s5"><div class="bg" style="background-image:url(ph/p7.jpg);background-position:center 30%;filter:blur(5px) brightness(.6);inset:-20px"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>05 / 10</span></div>
-<div class="num">20<em>+</em></div>
-<div class="txt"><div class="lab">clients</div><h2>helped over 20 people<br><em>transform their physiques.</em></h2><div class="sm">their wins mean more to me than any of mine.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s6"><div class="grain"></div>
-<div class="top"><span>client results</span><span>06 / 10</span></div>
-<img class="grid" src="ph/results.png">
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s7"><div class="bg" style="background-image:url(ph/p4.jpg);background-position:center 40%;filter:blur(10px) brightness(.55);inset:-30px"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>07 / 10</span></div>
-<div class="shots"><span>then</span><img src="ph/then.png"><div class="arr">↓</div><span>now</span><img src="ph/now.png"></div>
-<div class="txt"><div class="lab">the page</div><h2 style="font-size:78px">grew my page past 1,000.<br><em>thank you for being one of them.</em></h2></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s8"><div class="bg" style="background-image:url(ph/p8.jpg);background-position:center 70%"></div><div class="sh" style="background:linear-gradient(rgba(10,9,8,.92),rgba(10,9,8,.55) 38%,rgba(10,9,8,0) 55%,rgba(10,9,8,0) 85%,rgba(10,9,8,.6))"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>08 / 10</span></div>
-<div class="txt" style="top:170px;bottom:auto"><div class="lab">solo</div><h2>went overseas <em>on my own.</em></h2><div class="sm">if something scares you a little, that's usually a sign to do it.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s9"><div class="bg" style="background-image:url(ph/p5.jpg);background-position:center 45%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>09 / 10</span></div>
-<div class="txt"><div class="lab">the lesson</div><h2>none of it happened<br>in one big moment.</h2><div class="sm">it was a lot of ordinary days, stacked on top of each other.</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
-
-<section class="s" id="s10"><div class="bg" style="background-image:url(ph/p6.jpg);background-position:center 10%"></div><div class="sh"></div><div class="grain"></div>
-<div class="top"><span>2026 in review</span><span>10 / 10</span></div>
-<div class="txt"><div class="lab">your turn</div><h2>what did you do this year that <em>last year's you</em> wouldn't believe?</h2><div class="sm">you've probably done more than you think. tell me below 👇</div></div>
-<div class="foot">@MYLESBROWN_FITNESS</div></section>
+<section class="s" id="s1"><div class="bg" style="background-image:url(ph/p1.jpg);background-position:center 0%;"></div><div class="sh"></div><div class="grain"></div><div class="txt cover"><div class="hero big">2026</div><div class="subh">quietly proud.</div><div class="sm">a few things I didn’t stop to notice until now.</div></div></section>
+<section class="s" id="s2"><div class="bg" style="background-image:url(ph/p2.jpg);background-position:center 8%;"></div><div class="sh"></div><div class="grain"></div><div class="txt " style=""><div class="lab"><i></i>on stage<i></i></div><div class="hero">3 shows.</div><div class="subh">&amp; a pro card at 20.</div></div></section>
+<section class="s" id="s3"><div class="bg" style="background-image:url(ph/p9.jpg);background-position:center 20%;"></div><div class="sh"></div><div class="grain"></div><div class="txt " style=""><div class="lab"><i></i>the leap<i></i></div><div class="hero">went online.</div><div class="subh">left in-person training behind.</div><div class="sm">scary at the time. it was for the best.</div></div></section>
+<section class="s" id="s4"><div class="bg" style="background-image:url(ph/p3.jpg);background-position:center center;"></div><div class="sh"></div><div class="grain"></div><div class="txt " style=""><div class="lab"><i></i>the business<i></i></div><div class="hero">5 figures.</div><div class="subh">scaled my coaching business.</div><div class="sm">grateful to every client who trusted me with their goals.</div></div></section>
+<section class="s" id="s5"><div class="bg" style="background-image:url(ph/p7.jpg);background-position:center 30%;filter:blur(5px) brightness(.6);inset:-20px"></div><div class="sh"></div><div class="grain"></div><div class="txt mid" style=""><div class="lab"><i></i>clients<i></i></div><div class="hero">20+</div><div class="subh">physiques transformed.</div><div class="sm">their wins mean more to me than any of mine.</div></div></section>
+<section class="s" id="s6"><div class="grain"></div><div class="lab gl"><i></i>the results<i></i></div><img class="grid" src="ph/results.png"></section>
+<section class="s" id="s7"><div class="bg" style="background-image:url(ph/p4.jpg);background-position:center 40%;filter:blur(10px) brightness(.55);inset:-30px"></div><div class="grain"></div><div class="shots"><span>then</span><img src="ph/then.png"><div class="arr">↓</div><span>now</span><img src="ph/now.png"></div><div class="txt " style=""><div class="lab"><i></i>the page<i></i></div><div class="hero">1,000+</div><div class="subh">thank you for being one of them.</div></div></section>
+<section class="s" id="s8"><div class="bg" style="background-image:url(ph/p8.jpg);background-position:center 70%;"></div><div class="sh" style="background:linear-gradient(rgba(10,9,8,.92),rgba(10,9,8,.55) 40%,rgba(10,9,8,0) 58%,rgba(10,9,8,0) 85%,rgba(10,9,8,.5))"></div><div class="grain"></div><div class="txt " style="top:120px;bottom:auto"><div class="lab"><i></i>solo<i></i></div><div class="hero">went solo.</div><div class="subh">packed a bag and went overseas alone.</div><div class="sm">if something scares you a little, that’s usually a sign to do it.</div></div></section>
+<section class="s" id="s9"><div class="bg" style="background-image:url(ph/p5.jpg);background-position:center 45%;"></div><div class="sh"></div><div class="grain"></div><div class="txt " style=""><div class="lab"><i></i>the lesson<i></i></div><div class="hero" style="font-size:128px">no big moment.</div><div class="subh">just ordinary days, stacked.</div></div></section>
+<section class="s" id="s10"><div class="bg" style="background-image:url(ph/p6.jpg);background-position:center 10%;"></div><div class="sh"></div><div class="grain"></div><div class="txt " style=""><div class="lab"><i></i>your turn<i></i></div><div class="hero">your 2026?</div><div class="subh">what did you do this year that last year’s you wouldn’t believe?</div><div class="sm">tell me below 👇</div></div></section>
 </body></html>
